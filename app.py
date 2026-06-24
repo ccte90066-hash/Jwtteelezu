@@ -199,8 +199,8 @@ from http import HTTPStatus
 class __Teelez_ylz__:
  def __init__(self):
   _p, _b, _l = "polar", "bear", "loginbp"
-  _v1, _v2 = "1.123", "1"
-  _r1, _r2 = "OB", "53"
+  _v1, _v2 = "1.126", "1"
+  _r1, _r2 = "OB", "54"
   _domain = f"{_p}{_b}.com"
   self._data = SimpleNamespace()
   self.is_emulator = False
